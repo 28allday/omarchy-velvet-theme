@@ -1,0 +1,52 @@
+# Omarchy Velvet — Midnight Omarchyton (1986)
+# Deep velvet cobalt, crimson roses, picket ivory, and golden tulip ochre.
+
+mode = "dark"
+
+# Velvet Rose accent & Cobalt Velvet selection
+accent = "#e64553"
+selection = "#22365c"
+selection_background = "#22365c"
+selection_foreground = "#f7f3ea"
+cursor = "#f5cf6e"
+muted = "#546c91"
+
+# Boot splash & login highlights
+splash_accent = "#e64553"
+splash_foreground = "#f7f3ea"
+
+# Midnight Velvet surfaces
+background = "#0d1629"
+dark_background = "#09101f"
+darker_background = "#060b16"
+lighter_background = "#162440"
+
+# Picket-Fence Ivory & Dusk Slate foregrounds
+foreground = "#e8e2d5"
+dark_foreground = "#8d9db8"
+light_foreground = "#f0ebe0"
+bright_foreground = "#f7f3ea"
+
+# Semantic & ANSI normal colors
+# red: Velvet Rose | yellow: Billboard Ochre | orange: Terracotta Brick | green: Carolina Pine
+# cyan: CRT Phosphor | blue: Cobalt Sky | magenta: Dusk Lavender | brown: Parlor Walnut
+red = "#e64553"
+yellow = "#e6b84c"
+orange = "#dc7d4b"
+green = "#6ba368"
+cyan = "#63b2c4"
+blue = "#5c95e6"
+magenta = "#b878c9"
+brown = "#9c6244"
+
+# ANSI bright colors
+bright_red = "#f56673"
+bright_yellow = "#f5cf6e"
+bright_green = "#8bc283"
+bright_cyan = "#88cfde"
+bright_blue = "#82b4f8"
+bright_magenta = "#d19ce0"
+
+# Hyprland & shell active/inactive border gradients (read by Omarchy templates)
+hyprland_active_border = "rgba(e64553ff) rgba(5c95e6ff) 45deg"
+hyprland_inactive_border = "rgba(2c3f63b8)"
