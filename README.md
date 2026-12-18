@@ -9,7 +9,7 @@ A dark theme for **Omarchy**, inspired by David Lynch and Frederick Elmes's *Blu
 Install and apply directly with Omarchy (installs as **Velvet** in `~/.config/omarchy/themes/velvet`):
 
 ```bash
-omarchy theme install https://github.com/28allday/omarchy-velvet
+omarchy theme install https://github.com/28allday/omarchy-velvet-theme
 ```
 
 > Everything is driven cleanly from `colors.toml` — no code-executing theme overrides (`.lua`, terminal configs, or `vscode.json`) are shipped, so Omarchy generates every app and shell surface automatically with zero warnings.

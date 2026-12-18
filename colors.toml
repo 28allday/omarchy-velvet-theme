@@ -8,7 +8,6 @@ accent = "#e64553"
 selection = "#22365c"
 selection_background = "#22365c"
 selection_foreground = "#f7f3ea"
-cursor = "#f5cf6e"
 muted = "#546c91"
 
 # Boot splash & login highlights
